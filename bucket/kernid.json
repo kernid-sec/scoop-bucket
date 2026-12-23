@@ -1,0 +1,31 @@
+{
+  "version": "0.2.4",
+  "description": "Offline-first EU CRA SBOM, ELF/DWARF reachability VEX, and vulnerability CLI",
+  "homepage": "https://kernid.com/cli/",
+  "license": {
+    "identifier": "Freeware",
+    "url": "https://kernid.com/en/terms/"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://releases.kernid.com/cli/v0.2.4/kernid_0.2.4_windows_amd64.zip",
+      "hash": "5388d906f4cd052464bdc6164cb81a03a1448c4547e78e89a02fa11856c6d3ad"
+    }
+  },
+  "bin": "kernid.exe",
+  "checkver": {
+    "url": "https://releases.kernid.com/cli/latest/VERSION",
+    "regex": "v?([0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.]+)?)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://releases.kernid.com/cli/v$version/kernid_$version_windows_amd64.zip"
+      }
+    },
+    "hash": {
+      "url": "https://releases.kernid.com/cli/v$version/checksums.sha256.txt"
+    }
+  },
+  "notes": "Run 'kernid version' and 'kernid db info --offline' to verify installation. Docs: https://kernid.com/cli/"
+}
