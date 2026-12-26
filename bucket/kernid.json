@@ -1,6 +1,6 @@
 {
-  "version": "0.2.6",
-  "description": "Offline-first EU CRA SBOM, ELF/DWARF reachability VEX, and vulnerability CLI",
+  "version": "0.3.0",
+  "description": "Offline-first EU CRA & Machinery (EU) 2023/1230 SBOM, DWARF VEX, and compliance CLI",
   "homepage": "https://kernid.com/cli/",
   "license": {
     "identifier": "Freeware",
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://releases.kernid.com/cli/v0.2.6/kernid_0.2.6_windows_amd64.zip",
-      "hash": "3fda2de6ba81e4be0ca5fd50d2bb8bde0af3fca79d8c44fb9d8f0ca9d1aaf55b"
+      "url": "https://releases.kernid.com/cli/v0.3.0/kernid_0.3.0_windows_amd64.zip",
+      "hash": "8faac9562c2f5fc94fa782c27358d5682d08b799710af78fc8eee2c3f28cc0ef"
     },
     "arm64": {
-      "url": "https://releases.kernid.com/cli/v0.2.6/kernid_0.2.6_windows_arm64.zip",
-      "hash": "22f2601dff758df93ad036652898cb8a02f9b3897b84a81b737ad452fdf0e97f"
+      "url": "https://releases.kernid.com/cli/v0.3.0/kernid_0.3.0_windows_arm64.zip",
+      "hash": "ea8b826b1496eac594005fc500403bc0dc6ebdddb84f102e00e07ff368ebf724"
     }
   },
   "bin": "kernid.exe",
